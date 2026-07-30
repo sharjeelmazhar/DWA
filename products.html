@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the full range of books at Pageturner Books. Filter by category and turn the pages to find your next read, all priced in pounds.">
+  <title>All Books - Pageturner Books</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="Pageturner Books home">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="cart.html" class="cart-link">
+              Cart <span class="cart-count" id="cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <h1 class="section-title">All Books</h1>
+      <p class="section-subtitle">Browse our full collection and add your
+         favourites to the basket.</p>
+
+      <!-- Toolbar: category filter and a count of the results. -->
+      <div class="toolbar">
+        <div>
+          <label for="category-filter">Filter by category:</label>
+          <select id="category-filter">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+        <p id="result-count" aria-live="polite"></p>
+      </div>
+
+      <!-- The book cards for the current page go here. -->
+      <div class="book-grid" id="products-grid"></div>
+
+      <!-- The page number buttons are built by JavaScript. -->
+      <nav class="pagination" id="pagination" aria-label="Book pages"></nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h3>Pageturner Books</h3>
+          <p>Your friendly online bookstore, bringing great stories to readers
+             everywhere since 2024.</p>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="products.html">All Books</a></li>
+            <li><a href="products.html">Best Sellers</a></li>
+            <li><a href="cart.html">Your Cart</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>123 Reading Lane<br>London, UK<br>hello@pageturnerbooks.example</p>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2024 Pageturner Books. Student project for
+         a Web Development assignment.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/books.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
