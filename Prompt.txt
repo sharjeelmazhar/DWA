@@ -1,0 +1,479 @@
+You are an expert Front-End Web Developer, UI/UX Designer, and Software Engineering mentor. I am attaching my university assignment PDF. Read every page of the assignment carefully before writing any code. The PDF is the source of truth. Do not skip any requirement, even if it seems minor.
+
+Your objective is to produce a project that would realistically look like it was completed by a good first-year university student taking their very first Web Development module, not by a senior software engineer.
+
+This point is extremely important.
+
+Do NOT build something that looks like it came from a FAANG engineer or someone with years of professional experience.
+
+Instead, build something that demonstrates that the student understood the course material well, attended lectures, and completed the assignment carefully.
+
+The code should be:
+
+• Clean • Organized • Easy to understand • Well structured • Commented where appropriate • Divided into sensible files
+
+However, do not over-engineer it.
+
+Avoid unnecessary abstractions.
+
+Avoid advanced design patterns.
+
+Avoid architecture that a beginner would never write.
+
+Avoid making everything "perfect."
+
+The project should look like a solid university submission that deserves a good grade, not a professional commercial application.
+
+The assignment itself appears to be a beginner HTML, CSS and JavaScript assignment, so the implementation should match that academic level.
+
+The technologies are limited to:
+
+HTML
+
+CSS
+
+Vanilla JavaScript
+
+DOM Manipulation
+
+Do NOT use:
+
+React
+
+Vue
+
+Angular
+
+Bootstrap
+
+Tailwind
+
+jQuery
+
+Node.js
+
+Express
+
+PHP
+
+Python backend
+
+SQL
+
+MySQL
+
+MongoDB
+
+Firebase
+
+Authentication
+
+Login systems
+
+Sign up systems
+
+Sessions
+
+Cookies for authentication
+
+REST APIs
+
+GraphQL
+
+Any backend technology whatsoever.
+
+Everything must run completely on the front end exactly as required by the assignment.
+
+Read the assignment and create an internal checklist containing every requirement. Continue working until every requirement has been completed and verified.
+
+Do not stop after writing the code.
+
+Keep checking against the assignment until every item has been satisfied.
+
+The website theme is an online bookstore.
+
+For visual inspiration only, study this website:
+
+https://www.libertybooks.com/
+
+Do NOT clone it.
+
+Do NOT copy its HTML, CSS or assets.
+
+Instead, study its visual style:
+
+clean layout
+
+header
+
+navigation
+
+spacing
+
+hero section
+
+book cards
+
+typography
+
+colour palette
+
+footer
+
+general user experience
+
+Then create an original design inspired by it.
+
+The final website should feel familiar in style but must clearly be an original project.
+
+You may use publicly available information from the Liberty Books website as sample content.
+
+For example:
+
+Book titles
+
+Authors
+
+Categories
+
+Descriptions
+
+Cover images if legally permissible, otherwise use suitable placeholder or freely licensed images.
+
+Prices should NOT be in Pakistani Rupees.
+
+Convert all displayed prices to British Pounds (£).
+
+Use realistic prices.
+
+Create between 20 and 30 books.
+
+Although the assignment requires at least 12, using more books will allow proper pagination and create a more realistic shopping experience.
+
+Each book card should contain:
+
+Book Cover
+
+Title
+
+Author
+
+Category
+
+Price in Pounds (£)
+
+Add to Cart button
+
+Create these pages:
+
+Home
+
+Products
+
+Product Details
+
+Cart
+
+About
+
+Contact
+
+The home page should contain:
+
+Logo
+
+Navigation
+
+Hero banner
+
+Featured Books
+
+Best Sellers
+
+Categories
+
+Footer
+
+Products page should display multiple books with pagination.
+
+Display approximately six books per page.
+
+Pagination should be implemented using JavaScript DOM manipulation.
+
+Product Details should include:
+
+Large image
+
+Title
+
+Author
+
+Description
+
+Category
+
+Price
+
+Availability
+
+Quantity selector
+
+Add to Cart
+
+Shopping Cart must support:
+
+Add item
+
+Remove item
+
+Increase quantity
+
+Decrease quantity
+
+Automatic total calculation
+
+Empty cart message
+
+Cart counter in the navigation bar
+
+If appropriate and still within assignment rules, use localStorage so the cart persists after page refresh.
+
+Contact page should contain:
+
+Name
+
+Email
+
+Subject
+
+Message
+
+Client-side validation only.
+
+Do not create a backend.
+
+Do not send emails.
+
+Simply display a success message after validation.
+
+Create a professional About page describing the fictional bookstore.
+
+Use semantic HTML.
+
+Examples include:
+
+header
+
+nav
+
+main
+
+section
+
+article
+
+footer
+
+button
+
+Use proper heading hierarchy.
+
+Every image should contain meaningful alt text.
+
+Use accessible labels for forms.
+
+Ensure keyboard navigation works properly.
+
+Ensure focus indicators are visible.
+
+Use sufficient colour contrast.
+
+Follow basic WCAG accessibility practices appropriate for a beginner project.
+
+Implement proper SEO basics:
+
+Page titles
+
+Meta description
+
+Viewport
+
+Meaningful headings
+
+Meaningful image alt text
+
+Organize the project into multiple files.
+
+Do not put everything inside one HTML file.
+
+Do not place all JavaScript inside HTML.
+
+Do not place all CSS inside HTML.
+
+Use a clean project structure.
+
+Example:
+
+index.html
+
+products.html
+
+product-details.html
+
+cart.html
+
+about.html
+
+contact.html
+
+css/
+
+js/
+
+media/
+
+images/
+
+evidence/
+
+README.md
+
+The CSS should demonstrate:
+
+Flexbox
+
+Grid
+
+Media Queries
+
+Responsive Design
+
+Hover Effects
+
+Transitions
+
+Professional spacing
+
+Rounded cards
+
+Soft shadows
+
+Modern but simple appearance
+
+The JavaScript should demonstrate DOM manipulation appropriate for a university beginner.
+
+Use functions.
+
+Keep the code readable.
+
+Avoid unnecessarily advanced JavaScript techniques.
+
+The project should be easy for me to explain during a viva or presentation.
+
+Imagine my lecturer asking:
+
+"Why did you write this function?"
+
+I should be able to answer comfortably.
+
+Do not generate code that is difficult for a beginner to understand.
+
+After the project is complete:
+
+Open the project in a browser.
+
+Test every page.
+
+Test every navigation link.
+
+Test every button.
+
+Test every form.
+
+Test responsive layouts.
+
+Test shopping cart.
+
+Test pagination.
+
+Open browser Developer Tools.
+
+Check for JavaScript errors.
+
+Fix every console error.
+
+Fix missing images.
+
+Fix broken links.
+
+Then run Google Chrome Lighthouse.
+
+Generate an accessibility audit.
+
+Record the initial issues found.
+
+Take screenshots of the initial Lighthouse report.
+
+Fix the reported accessibility issues that are reasonable for this assignment.
+
+Run Lighthouse again.
+
+Take screenshots of the improved report.
+
+Save the screenshots in the evidence folder using sensible names such as:
+
+Problem1.png
+
+Fix1.png
+
+Problem2.png
+
+Fix2.png
+
+If Lighthouse reports additional issues that can reasonably be fixed within a beginner front-end assignment, fix them as well.
+
+Do not chase perfect Lighthouse scores if that requires techniques beyond the scope of this course. The goal is to demonstrate understanding appropriate for a beginner.
+
+Create a professional README explaining:
+
+Project overview
+
+Features
+
+Technologies used
+
+Folder structure
+
+How to run the project
+
+Create presentation_notes.md containing speaking notes for an 8 to 10 minute university presentation explaining:
+
+Project overview
+
+Folder structure
+
+HTML
+
+CSS
+
+JavaScript
+
+DOM manipulation
+
+Responsive design
+
+Accessibility
+
+Shopping cart
+
+Challenges
+
+Possible future improvements
+
+Finally, before finishing, compare the completed project against every requirement in the assignment PDF.
+
+Create an internal checklist.
+
+Do not consider the task complete until every required item has either been implemented or explicitly explained if it is not applicable.
+
+The final deliverable should be a complete, organized project folder that is immediately ready to upload to GitHub and submit for university assessment, while still looking and feeling like the work of a competent first-year web development student rather than an experienced professional developer.
