@@ -1,0 +1,37 @@
+Please make the following final updates to the project. This is the final polishing pass before submission. Do not rebuild anything; only update and improve the existing project.
+
+1. Branding
+- Replace "Pageturner Books" with "London Online Book Store" (or "London Online Bookshop" if it fits better).
+- Replace every occurrence of "2024" with "2026".
+- Keep the wording "Student Project for a Web Development Assignment" in the footer, but update it to use the new bookstore name and the year 2026.
+- Search the entire project to ensure there are no remaining references to "Pageturner Books" or "2024".
+
+Example footer:
+© 2026 London Online Book Store. Student Project for a Web Development Assignment.
+
+2. Book Images
+- I have added a new folder named "New_Images".
+- Use the book images from the "New_Images" folder throughout the project.
+- Replace all old or placeholder book covers with these images.
+- Ensure all image paths work correctly and every image has meaningful alt text.
+
+3. Final Project Check
+- Review the project against the assignment PDF one last time.
+- Verify every required feature is present and working.
+- Check responsiveness on desktop, tablet, and mobile.
+- Check all navigation links, buttons, forms, pagination, shopping cart, and product details.
+- Ensure there are no broken links, missing images, or JavaScript console errors.
+- Run Lighthouse again and make sure the accessibility evidence is complete if any updates are needed.
+
+4. PowerPoint Presentation
+- If possible, create a professional PowerPoint (.pptx) presentation suitable for this assignment.
+- Around 10-11 slides is sufficient.
+- The slides should look like they were prepared by a good first-year university student, not a professional designer.
+- Include screenshots of the website where appropriate.
+- Cover the project overview, technologies used, website pages, HTML, CSS, JavaScript, responsiveness, accessibility, shopping cart functionality, challenges, future improvements, and a final "Thank You / Questions" slide.
+- Add brief speaker notes or presentation text where appropriate so I can easily present the project.
+
+5. Final Deliverable
+- Return a complete, organized project folder ready for submission.
+- Ensure the project still looks like the work of a competent university student and not an experienced software engineer.
+- Before finishing, perform one final verification that every assignment requirement has been satisfied.

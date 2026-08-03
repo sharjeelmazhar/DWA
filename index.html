@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pageturner Books is an online bookstore with a hand-picked range of fiction, mystery, science fiction and children's books, all priced in pounds.">
+  <title>Pageturner Books - Your Online Bookstore</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- Skip link helps keyboard users jump past the navigation. -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===== Header and navigation (repeated on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="Pageturner Books home">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="cart.html" class="cart-link">
+              Cart <span class="cart-count" id="cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Main content ===== -->
+  <main id="main-content">
+    <div class="container">
+
+      <!-- Hero banner -->
+      <section class="hero">
+        <h1>Discover your next favourite book</h1>
+        <p>Thousands of stories waiting on the shelf. Browse our hand-picked
+           collection of fiction, mystery, science fiction and more &mdash;
+           all delivered to your door.</p>
+        <a class="btn btn-accent" href="products.html">Shop all books</a>
+      </section>
+
+      <!-- Featured Books (filled in by home.js) -->
+      <section class="section" aria-labelledby="featured-heading">
+        <h2 class="section-title" id="featured-heading">Featured Books</h2>
+        <p class="section-subtitle">A few titles our team is loving right now.</p>
+        <div class="book-grid" id="featured-books"></div>
+      </section>
+
+      <!-- Best Sellers (filled in by home.js) -->
+      <section class="section" aria-labelledby="bestsellers-heading">
+        <h2 class="section-title" id="bestsellers-heading">Best Sellers</h2>
+        <p class="section-subtitle">The books our customers buy the most.</p>
+        <div class="book-grid" id="bestseller-books"></div>
+      </section>
+
+      <!-- Categories (filled in by home.js) -->
+      <section class="section" aria-labelledby="categories-heading">
+        <h2 class="section-title" id="categories-heading">Browse by Category</h2>
+        <p class="section-subtitle">Find exactly the kind of book you are after.</p>
+        <div class="category-grid" id="category-list"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== Footer (repeated on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h3>Pageturner Books</h3>
+          <p>Your friendly online bookstore, bringing great stories to readers
+             everywhere since 2024.</p>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="products.html">All Books</a></li>
+            <li><a href="products.html">Best Sellers</a></li>
+            <li><a href="cart.html">Your Cart</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>123 Reading Lane<br>London, UK<br>hello@pageturnerbooks.example</p>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2024 Pageturner Books. Student project for
+         a Web Development assignment.</p>
+    </div>
+  </footer>
+
+  <!-- Small pop-up message used when a book is added to the cart. -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts: the data first, then the shared code, then this page's code. -->
+  <script src="js/books.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
