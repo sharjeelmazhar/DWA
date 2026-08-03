@@ -13,6 +13,10 @@ Example footer:
 - I have added a new folder named "New_Images".
 - Use the book images from the "New_Images" folder throughout the project.
 - Replace all old or placeholder book covers with these images.
+- The images have different resolutions, aspect ratios, widths, and heights. Take this into consideration when displaying them.
+- The website should present all book covers in a visually consistent and professional way. Every product card should have the same overall appearance regardless of the original image dimensions.
+- Normalize the display of all book covers using appropriate CSS and HTML techniques (for example, consistent image containers and suitable object-fit behavior) so that product cards remain aligned and uniform.
+- Do not stretch or distort images. Preserve their aspect ratios while ensuring the layout looks clean and consistent.
 - Ensure all image paths work correctly and every image has meaningful alt text.
 
 3. Final Project Check
