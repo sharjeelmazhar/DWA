@@ -35,3 +35,41 @@ Example footer:
 - Return a complete, organized project folder ready for submission.
 - Ensure the project still looks like the work of a competent university student and not an experienced software engineer.
 - Before finishing, perform one final verification that every assignment requirement has been satisfied.
+
+One final requirement regarding Git and GitHub:
+
+From now on, use ONLY the existing `master` branch.
+
+Do NOT create any new branches for this project.
+
+Do NOT switch to another branch.
+
+Do NOT create feature branches, temporary branches, or experimental branches.
+
+Perform all work directly on the existing `master` branch.
+
+When updating the repository:
+
+1. Pull the latest changes from the remote `master` branch before making any modifications.
+2. Make all required changes locally on `master`.
+3. Commit the changes with clear, meaningful commit messages.
+4. Push the changes back to the remote `master` branch.
+
+The final state of the project should exist only on the `master` branch.
+
+There is no need to create pull requests or merge branches.
+
+Treat `master` as the single source of truth for this project.
+
+After pushing, verify that the remote `master` branch contains all of the latest project files, including:
+
+- Updated website
+- Updated branding (2026, London Online Book Store)
+- New book images from the `New_Images` folder
+- README
+- presentation_notes.md
+- PowerPoint presentation (.pptx), if created
+- Accessibility evidence
+- All HTML, CSS, JavaScript, and media files
+
+Before finishing, perform one final verification that the local `master` branch and the remote `master` branch are fully synchronized and contain the complete, final version of the project.
