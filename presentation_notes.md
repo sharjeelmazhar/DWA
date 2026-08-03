@@ -1,4 +1,4 @@
-# Presentation Notes &ndash; Pageturner Books
+# Presentation Notes &ndash; London Online Book Store
 
 These are my speaking notes for an 8&ndash;10 minute presentation about my
 Web Development project. They are written the way I would actually say them, so
@@ -8,7 +8,7 @@ I can talk through the project confidently in a viva.
 
 ## 1. Project Overview (about 1 minute)
 
-- My project is called **Pageturner Books**. It is an online bookstore website.
+- My project is called **London Online Book Store**. It is an online bookstore website.
 - I built it with only **HTML, CSS and vanilla JavaScript**. There is no
   framework and no backend &ndash; everything runs in the browser.
 - The idea was to make a small but complete shopping website: you can browse
@@ -29,8 +29,9 @@ I can talk through the project confidently in a viva.
   - `main.js` has the shared cart code,
   - and then each page has its own small file, like `products.js` and
     `cart.js`.
-- Images are in the **`images/`** folder and my accessibility evidence is in
-  the **`evidence/`** folder.
+- The book cover images are in the **`New_Images/`** folder, the logo and
+  banner SVGs are in **`images/`**, and my accessibility evidence is in the
+  **`evidence/`** folder.
 
 ## 3. HTML (about 1 minute)
 
@@ -55,6 +56,10 @@ I can talk through the project confidently in a viva.
   lift up slightly and the buttons change colour smoothly.
 - I used **rounded corners and soft shadows** to make the cards look modern but
   simple.
+- My real book covers all have **different widths and heights**, so I put each
+  one in a fixed-size image area and used **`object-fit: contain`**. That shows
+  the whole cover without stretching or cropping it, and every product card
+  stays exactly the same size and lines up neatly.
 
 ## 5. JavaScript and DOM Manipulation (about 2 minutes)
 

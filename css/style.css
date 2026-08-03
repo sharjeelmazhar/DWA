@@ -1,5 +1,5 @@
 /* ==========================================================================
-   style.css  -  Pageturner Books
+   style.css  -  London Online Book Store
    One stylesheet for the whole website so the look stays consistent.
    I have grouped the rules with comments to make them easier to find.
    ========================================================================== */
@@ -272,11 +272,17 @@ select:focus {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
 }
 
+/* Book covers come in different widths, heights and aspect ratios, so I give
+   every card an image area of the same size and use object-fit: contain. That
+   shows the whole cover without stretching or cropping it, and the soft
+   background fills any leftover space so all the cards still line up neatly. */
 .book-card img {
   width: 100%;
-  height: 280px;
-  object-fit: cover;
-  background-color: #eee;
+  height: 300px;
+  object-fit: contain;
+  background-color: #f3f5f5;
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
 }
 
 .book-card-body {
@@ -433,7 +439,12 @@ select:focus {
 
 .product-details .product-image img {
   width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  background-color: #f3f5f5;
+  border: 1px solid var(--border);
   border-radius: var(--radius);
+  padding: 16px;
 }
 
 .product-details h1 {
@@ -543,7 +554,9 @@ select:focus {
 .cart-item-info img {
   width: 54px;
   height: 78px;
-  object-fit: cover;
+  object-fit: contain;
+  background-color: #f3f5f5;
+  border: 1px solid var(--border);
   border-radius: 4px;
 }
 

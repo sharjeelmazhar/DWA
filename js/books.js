@@ -13,7 +13,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-01.svg",
+    image: "New_Images/The%20Great%20Gatsby.webp",
     description: "A dazzling portrait of the Jazz Age, following the mysterious millionaire Jay Gatsby and his obsession with the beautiful Daisy Buchanan."
   },
   {
@@ -25,7 +25,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-02.svg",
+    image: "New_Images/To%20Kill%20a%20Mockingbird.webp",
     description: "A powerful story of childhood, injustice and moral courage in the American South, seen through the eyes of young Scout Finch."
   },
   {
@@ -37,7 +37,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-03.svg",
+    image: "New_Images/1984.jpg",
     description: "A chilling vision of a totalitarian future where the Party watches everything and free thought itself has become a crime."
   },
   {
@@ -49,7 +49,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: false,
-    image: "images/book-04.svg",
+    image: "New_Images/Pride%20and%20Prejudice.jpg",
     description: "The witty and romantic tale of Elizabeth Bennet and the proud Mr Darcy, exploring love, class and first impressions."
   },
   {
@@ -61,7 +61,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-05.svg",
+    image: "New_Images/The%20Hobbit.png",
     description: "Bilbo Baggins is swept into an epic quest to reclaim a treasure guarded by the dragon Smaug in this beloved fantasy adventure."
   },
   {
@@ -73,7 +73,7 @@ const books = [
     availability: "Limited Stock",
     featured: false,
     bestSeller: true,
-    image: "images/book-06.svg",
+    image: "New_Images/Sherlock%20Holmes%20The%20Complete%20Collection.jpg",
     description: "Every classic case of the world's greatest detective, collected in one volume of thrilling deduction and adventure."
   },
   {
@@ -85,7 +85,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: true,
-    image: "images/book-07.svg",
+    image: "New_Images/Gone%20Girl.webp",
     description: "When Amy Dunne disappears on her fifth wedding anniversary, all eyes turn to her husband in this gripping psychological thriller."
   },
   {
@@ -97,7 +97,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-08.svg",
+    image: "New_Images/Dune.webp",
     description: "On the desert planet Arrakis, young Paul Atreides is caught in a struggle for control of the most valuable substance in the universe."
   },
   {
@@ -109,7 +109,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: false,
-    image: "images/book-09.svg",
+    image: "New_Images/The%20Alchemist.jpg",
     description: "A young shepherd named Santiago travels from Spain to Egypt in search of treasure and discovers the meaning of his own dreams."
   },
   {
@@ -121,7 +121,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-10.svg",
+    image: "New_Images/Sapiens%20A%20Brief%20History%20of%20Humankind.jpg",
     description: "A sweeping look at how Homo sapiens came to rule the world, from the Stone Age to the modern era of science and technology."
   },
   {
@@ -133,7 +133,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: true,
-    image: "images/book-11.svg",
+    image: "New_Images/Educated.jpg",
     description: "The unforgettable memoir of a young woman who leaves her survivalist family and, through education, transforms her life."
   },
   {
@@ -145,7 +145,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: true,
-    image: "images/book-12.svg",
+    image: "New_Images/Becoming.jpg",
     description: "The former First Lady of the United States shares the deeply personal story of her life, from Chicago to the White House."
   },
   {
@@ -157,7 +157,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: false,
-    image: "images/book-13.svg",
+    image: "New_Images/The%20Very%20Hungry%20Caterpillar.jpg",
     description: "A much-loved picture book following a tiny caterpillar as it eats its way through the week and becomes a beautiful butterfly."
   },
   {
@@ -169,7 +169,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: false,
-    image: "images/book-14.svg",
+    image: "New_Images/Matilda.webp",
     description: "A brilliant little girl with extraordinary powers takes on the terrifying headmistress Miss Trunchbull in this classic tale."
   },
   {
@@ -181,7 +181,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-15.svg",
+    image: "New_Images/Atomic%20Habits.jpg",
     description: "A practical guide to building good habits and breaking bad ones, one tiny change at a time."
   },
   {
@@ -193,7 +193,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: false,
-    image: "images/book-16.svg",
+    image: "New_Images/The%207%20Habits%20of%20Highly%20Effective%20People.jpg",
     description: "A timeless framework of principles for personal and professional effectiveness that has helped millions of readers."
   },
   {
@@ -205,7 +205,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: true,
-    image: "images/book-17.svg",
+    image: "New_Images/Murder%20on%20the%20Orient%20Express.jpg",
     description: "Detective Hercule Poirot must solve a baffling murder aboard a snowbound luxury train where everyone is a suspect."
   },
   {
@@ -217,7 +217,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: false,
-    image: "images/book-18.svg",
+    image: "New_Images/The%20Martian.jpg",
     description: "Stranded alone on Mars, astronaut Mark Watney must use science, humour and sheer determination to survive against the odds."
   },
   {
@@ -229,7 +229,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: false,
-    image: "images/book-19.svg",
+    image: "New_Images/Little%20Women.jpg",
     description: "The warm and enduring story of the four March sisters growing up together during and after the American Civil War."
   },
   {
@@ -241,7 +241,7 @@ const books = [
     availability: "Limited Stock",
     featured: false,
     bestSeller: false,
-    image: "images/book-20.svg",
+    image: "New_Images/The%20Diary%20of%20a%20Young%20Girl.jpg",
     description: "The moving real-life diary of a young Jewish girl hiding from the Nazis, written with honesty, hope and remarkable insight."
   },
   {
@@ -253,7 +253,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: false,
-    image: "images/book-21.svg",
+    image: "New_Images/Jane%20Eyre.webp",
     description: "An orphaned governess finds love and independence in this passionate and groundbreaking Victorian novel."
   },
   {
@@ -265,7 +265,7 @@ const books = [
     availability: "In Stock",
     featured: false,
     bestSeller: false,
-    image: "images/book-22.svg",
+    image: "New_Images/The%20Notebook.jpg",
     description: "A heartfelt love story that spans decades, reminding us of the power of memory and devotion."
   },
   {
@@ -277,7 +277,7 @@ const books = [
     availability: "In Stock",
     featured: true,
     bestSeller: true,
-    image: "images/book-23.svg",
+    image: "New_Images/Harry%20Potter%20and%20the%20Philosopher's%20Stone.jpg",
     description: "An ordinary boy discovers he is a wizard and begins his first magical year at Hogwarts School of Witchcraft and Wizardry."
   },
   {
@@ -289,7 +289,7 @@ const books = [
     availability: "Out of Stock",
     featured: false,
     bestSeller: true,
-    image: "images/book-24.svg",
+    image: "New_Images/The%20Chronicles%20of%20Narnia.jpg",
     description: "Step through the wardrobe into the magical land of Narnia for seven timeless tales of adventure, courage and wonder."
   },
 ];

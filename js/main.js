@@ -4,7 +4,7 @@
 // I store the cart in localStorage so it stays even after the page is refreshed.
 
 // The key I use to save the cart in localStorage.
-var CART_KEY = "pageturnerCart";
+var CART_KEY = "londonBookStoreCart";
 
 // ---------- Cart storage helpers ----------
 

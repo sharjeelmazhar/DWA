@@ -35,7 +35,7 @@ function showProduct() {
   }
 
   // Set the browser tab title to the book title (good for SEO).
-  document.title = book.title + " - Pageturner Books";
+  document.title = book.title + " - London Online Book Store";
 
   // Work out whether the "Add to Cart" button should be turned off.
   var soldOut = (book.availability === "Out of Stock");

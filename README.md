@@ -1,6 +1,6 @@
-# Pageturner Books
+# London Online Book Store
 
-Pageturner Books is a fictional online bookstore built as a first-year
+London Online Book Store is a fictional online bookstore built as a first-year
 university Web Development assignment. It is a **front-end only** website made
 with plain HTML, CSS and vanilla JavaScript &mdash; there is no framework, no
 library and no backend.
@@ -49,8 +49,12 @@ is still there after the page is refreshed.
   effects. All the styling is in one stylesheet, `css/style.css`.
 - **Vanilla JavaScript** &ndash; DOM manipulation, functions, arrays, objects
   and `localStorage`. No jQuery or any other library.
-- **SVG images** &ndash; the book covers, logo and hero banner are simple SVG
-  files, so the whole project works offline with no external image requests.
+- **Images** &ndash; the book covers are real cover images stored in the
+  `New_Images/` folder (a mix of `.jpg`, `.webp` and `.png`). Because they come
+  in different shapes and sizes, I display them inside fixed-size containers
+  with `object-fit: contain` so every product card stays the same size without
+  stretching or cropping the artwork. The logo, hero banner and favicon are
+  simple SVG files that are drawn in the browser.
 
 ## Folder Structure
 
@@ -72,7 +76,8 @@ DWA/
 │   ├── product-details.js  Shows one book and its quantity selector
 │   ├── cart.js             Draws the basket and its buttons
 │   └── contact.js          Validates the contact form
-├── images/                 Book covers, logo, hero banner, favicon (SVG)
+├── images/                 Logo, hero banner and favicon (SVG)
+├── New_Images/             Book cover images (JPG / WEBP / PNG)
 ├── media/                  Spare folder for any extra media
 ├── evidence/               Accessibility audit screenshots (before / after)
 └── README.md               This file
@@ -129,9 +134,10 @@ browser console is clean.
 
 ## A Note on the Book Content
 
-The book titles and authors are real, well-known books used only as sample
-content for this university project. The cover images are simple placeholder
-graphics that I generated myself, so no copyrighted artwork is used.
+The book titles, authors and cover images are real, well-known books used only
+as sample content to make this university project look realistic. They are not
+being sold and no commercial use is intended &ndash; this is a student project
+for a Web Development assignment.
 
 ---
 

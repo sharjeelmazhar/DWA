@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="250" height="44" viewBox="0 0 250 44" role="img" aria-label="Pageturner Books logo">
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="44" viewBox="0 0 300 44" role="img" aria-label="London Online Book Store logo">
   <rect x="4" y="8" width="26" height="30" rx="3" fill="#2f6f76"/>
   <rect x="10" y="8" width="20" height="30" rx="3" fill="#3b8a92"/>
   <line x1="20" y1="10" x2="20" y2="36" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.5"/>
-  <text x="40" y="29" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#223">Pageturner</text>
-  <text x="179" y="29" font-family="Georgia, serif" font-size="22" fill="#2f6f76">Books</text>
+  <text x="40" y="28" font-family="Georgia, serif" font-size="19" font-weight="bold" fill="#223">London Online <tspan fill="#2f6f76" font-weight="normal">Book Store</tspan></text>
 </svg>
